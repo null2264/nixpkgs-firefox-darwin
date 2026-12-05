@@ -21,8 +21,8 @@
   },
   "firefox-nightly": {
     "version": "164.0a1",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-03-19-07-30-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
-    "sha256": "137deab22cedf0846c9598fe5aada567b9148337d542f9ff007931e832030400"
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/nightly/2026/12/2026-12-04-21-59-48-mozilla-central/firefox-164.0a1.en-US.mac.dmg",
+    "sha256": "a9d4b44a9aa1002278b75b93abd82c31e704cf2cb58527ee1c391463c2179287"
   },
   "librewolf-arm64": {
     "version": "146.0.1-1",
